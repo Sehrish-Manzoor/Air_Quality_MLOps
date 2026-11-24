@@ -10,7 +10,7 @@ __pycache__/
 .env.*
 !.env.example
 
-data/raw/
+
 processed_data/
 models/
 
