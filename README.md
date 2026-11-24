@@ -57,3 +57,38 @@ Git is used to track source code and documentation. DVC is used for data and mod
 - Practical 04: Feature engineering and chronological data splitting
 - Practical 05: Ridge Regression training and evaluation
 - Practical 06: Git version control (in progress)
+## Model Results
+
+The Ridge Regression model was evaluated on validation and held-out test data.
+
+| Metric | Validation | Test |
+|---|---:|---:|
+| MAE | 9.85 | 10.69 |
+| RMSE | 19.33 | 19.75 |
+
+The Ridge Regression model achieved better validation MAE and RMSE than the persistence baseline.
+
+## How to Run
+
+1. Clone or download the project.
+2. Open the project directory in VS Code.
+3. Create and activate a virtual environment:
+
+```powershell
+python -m venv .venv
+.venv\Scripts\Activate.ps1
+```
+
+4. Install dependencies:
+
+```powershell
+python -m pip install -r requirements.txt
+```
+
+5. Run the environment verification script:
+
+```powershell
+python check_environment.py
+```
+
+6. Run the project scripts from the project root as needed.
