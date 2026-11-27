@@ -17,3 +17,7 @@ models/
 reports/*.png
 '@ | Set-Content -Encoding utf8 .gitignore
 processed_data/
+
+# MLflow generated files
+mlruns/
+predictions_for_mlflow.csv
